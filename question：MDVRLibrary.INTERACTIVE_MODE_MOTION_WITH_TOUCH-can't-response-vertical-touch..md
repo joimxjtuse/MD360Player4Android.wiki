@@ -2,9 +2,8 @@ I know interactive mode contains: MOTION, MOTION and MOTION_WITH_TOUCH. Touch mo
 but MOTION_WITH_TOUCH mode only  support horizontal touch.  
 
 i create vrlibrary by code thiese:
-  
- `mVrLibrary = MDVRLibrary.with((Activity) getContext())
-                .displayMode(MDVRLibrary.DISPLAY_MODE_NORMAL)
+  `
+mVrLibrary = MDVRLibrary.with ( (Activity)getContext()).displayMode(MDVRLibrary.DISPLAY_MODE_NORMAL)
                 .eyePickEanbled(true)
                 .interactiveMode(MDVRLibrary.INTERACTIVE_MODE_MOTION_WITH_TOUCH)
                 .asVideo(new MDVRLibrary.IOnSurfaceReadyCallback() {
@@ -41,4 +40,5 @@ i create vrlibrary by code thiese:
                     }
                 })
                 .barrelDistortionConfig(new BarrelDistortionConfig().setDefaultEnabled(false).setScale(0.95f))
-                .build(mVrSurfaceView);`
+                .build(mVrSurfaceView);
+`
