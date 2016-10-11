@@ -3,7 +3,7 @@ but MOTION_WITH_TOUCH mode only  support horizontal touch.
 
 i create vrlibrary by code thiese:
   
- mVrLibrary = MDVRLibrary.with((Activity) getContext())
+ `mVrLibrary = MDVRLibrary.with((Activity) getContext())
                 .displayMode(MDVRLibrary.DISPLAY_MODE_NORMAL)
                 .eyePickEanbled(true)
                 .interactiveMode(MDVRLibrary.INTERACTIVE_MODE_MOTION_WITH_TOUCH)
@@ -41,4 +41,4 @@ i create vrlibrary by code thiese:
                     }
                 })
                 .barrelDistortionConfig(new BarrelDistortionConfig().setDefaultEnabled(false).setScale(0.95f))
-                .build(mVrSurfaceView);
+                .build(mVrSurfaceView);`
